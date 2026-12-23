@@ -1,0 +1,15 @@
+html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.nastaje{height:auto}.nastaje .svetla{position:relative}.nastaje.gotova :is(.r-gore,.etape){opacity:1;visibility:visible;position:static;padding:0 var(--ivica);width:auto;max-width:none}.nastaje.gotova .etape{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 28px;margin:clamp(24px,3vw,44px) 0}.nastaje .etape li b{display:block}.nastaje .etape li{opacity:1;display:block;border-top:1px solid var(--linija);padding:12px 0}.nastaje video{display:none}.prolaz{height:auto}.prolaz .lepi{position:relative;display:block!important;height:auto;padding:clamp(70px,9vw,140px) var(--ivica)!important}.prolaz .p-vrh,.prolaz .uz{position:static!important;width:auto!important;opacity:1!important;visibility:visible!important}.prolaz .vrata{position:static!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,42vw),1fr));gap:20px;width:auto!important;height:auto!important;aspect-ratio:auto!important;clip-path:none!important;overflow:visible!important;margin:36px 0}.prolaz .soba{position:static}.prolaz .slikaj{position:relative!important;inset:auto!important;display:block;width:100%!important;height:auto!important;aspect-ratio:3/4}.prolaz .soba figcaption{position:static!important;width:auto!important;opacity:1!important;translate:none!important;color:#14211f!important;padding-top:14px}.prolaz :is(.plan-kuce,.zidovi,.nacin){display:none!important}.auta{display:none}.crta{stroke-dashoffset:0}/* Samo kad je JavaScript iskljucen: ono sto inace ukljucuje skripta. */
+.nastaje .slika { opacity: 1; }
+.nastaje :is(.pomeraj, .l-gore, .prekidaci), .nacin, .pauza, .burger, .letve + .posle .broj { display: none !important; }
+.podnozje {
+  --fs: url(/avalske-doline/slike/fasada-s.7393c4b2.webp);
+  --fss: url(/avalske-doline/slike/fasada-s-svetlo.95c28690.webp);
+  --fa: url(/avalske-doline/slike/fasada-a.10c47ca1.webp);
+  --fas: url(/avalske-doline/slike/fasada-a-svetlo.396a92b0.webp);
+}
+.vrh { background: var(--noc); }
+@media (max-width: 820px) {
+  .vrh { position: static; flex-wrap: wrap; }
+  .vrh nav { display: flex; position: static; height: auto; flex-flow: row wrap; padding: 0; background: none; }
+  .vrh nav a { font-size: 22px; min-height: 44px; }
+}
