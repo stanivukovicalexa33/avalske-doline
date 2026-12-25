@@ -1,4 +1,4 @@
-html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.brojke ul{padding-block:0}.auta{display:none}.crta{stroke-dashoffset:0}.m200{stroke-dashoffset:0}.k-klik img{transition:none}/* Samo kad je JavaScript iskljucen: ono sto inace ukljucuje skripta. */
+html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.brojke ul{padding-block:0}.auta{display:none}.crta{stroke-dashoffset:0}.m200{stroke-dashoffset:0}.k-okvir:after,.k-ime,.k-razmak,.k-tabla,.k-tabla:after{transition:none}/* Samo kad je JavaScript iskljucen: ono sto inace ukljucuje skripta. */
 .nastaje .slika { opacity: 1; }
 .nastaje :is(.pomeraj, .l-gore, .prekidaci), .nacin, .pauza, .burger, .z-izbor, .letve + .posle .broj { display: none !important; }
 .podnozje {
