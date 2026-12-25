@@ -1,4 +1,4 @@
-html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.k-mat,.e-trake,.k-gra,.t-scena,.k-pap,.s-uvod>img{view-transition-name:none}.e-okna.zivo>figure>div{clip-path:none}.e-okna.zivo>figure img{scale:1}/* Samo kad je JavaScript iskljucen: ono sto inace ukljucuje skripta. */
+html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.brojke ul{padding-block:0}.auta{display:none}.crta{stroke-dashoffset:0}.m200{stroke-dashoffset:0}.k-okvir:after,.k-ime,.k-razmak,.k-tabla,.k-tabla:after{transition:none}/* Samo kad je JavaScript iskljucen: ono sto inace ukljucuje skripta. */
 .nastaje .slika { opacity: 1; }
 .nastaje :is(.pomeraj, .l-gore, .prekidaci), .nacin, .pauza, .burger, .z-izbor, .letve + .posle .broj { display: none !important; }
 .podnozje {
@@ -19,6 +19,7 @@ html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation
 
 /* clanak o gradnji: bez skripte scena pokazuje gotovu kucu, a tekst ide preko nje */
 .t-osa { display: none; }
+.t-vece { opacity: 1 !important; }
 .t-tekst > * { min-height: 70svh !important; }
 .t-tekst > * > div { position: static !important; margin: 0 !important; }
 .dalje .gotovo, .naslovnice .gotovo, .n-red .gotovo { clip-path: inset(0 36% 0 0); }

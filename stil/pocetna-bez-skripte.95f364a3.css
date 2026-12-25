@@ -19,6 +19,7 @@ html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation
 
 /* clanak o gradnji: bez skripte scena pokazuje gotovu kucu, a tekst ide preko nje */
 .t-osa { display: none; }
+.t-vece { opacity: 1 !important; }
 .t-tekst > * { min-height: 70svh !important; }
 .t-tekst > * > div { position: static !important; margin: 0 !important; }
 .dalje .gotovo, .naslovnice .gotovo, .n-red .gotovo { clip-path: inset(0 36% 0 0); }
