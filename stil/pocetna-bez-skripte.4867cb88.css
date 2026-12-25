@@ -16,3 +16,12 @@ html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation
   .vrh nav .m-vila { padding: 0 !important; margin: 0; }
   .m-vila b { font-size: 22px; margin: 0; width: auto; }
 }
+
+/* pismo i kalendar ispisuje skripta; bez nje ostaju kuca, nacin, ime, broj i poruka */
+.recenica,
+.p-dan { display: none; }
+
+.p-znak { position: static; float: right; margin-left: 16px; }
+
+/* donja traka bi bez skripte stajala preko teksta na strani Hvala */
+body:has(.hvala) .traka { display: none; }

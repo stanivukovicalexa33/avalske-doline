@@ -1,4 +1,4 @@
-html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.hodnik.zivo{height:auto}.promena{animation:none}.z-mreza img{transition:none}/* Samo kad je JavaScript iskljucen: ono sto inace ukljucuje skripta. */
+html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.brojke ul{padding-block:0}.auta{display:none}.crta{stroke-dashoffset:0}.m200{stroke-dashoffset:0}.k-klik img{transition:none}/* Samo kad je JavaScript iskljucen: ono sto inace ukljucuje skripta. */
 .nastaje .slika { opacity: 1; }
 .nastaje :is(.pomeraj, .l-gore, .prekidaci), .nacin, .pauza, .burger, .z-izbor, .letve + .posle .broj { display: none !important; }
 .podnozje {
@@ -16,3 +16,12 @@ html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation
   .vrh nav .m-vila { padding: 0 !important; margin: 0; }
   .m-vila b { font-size: 22px; margin: 0; width: auto; }
 }
+
+/* pismo i kalendar ispisuje skripta; bez nje ostaju kuca, nacin, ime, broj i poruka */
+.recenica,
+.p-dan { display: none; }
+
+.p-znak { position: static; float: right; margin-left: 16px; }
+
+/* donja traka bi bez skripte stajala preko teksta na strani Hvala */
+body:has(.hvala) .traka { display: none; }
